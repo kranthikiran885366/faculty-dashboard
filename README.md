@@ -1,5 +1,8 @@
 # Faculty Dashboard Management System
 
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+
 A comprehensive Next.js 14 faculty management platform for universities, featuring role-based dashboards for faculty members, Heads of Department (HOD), and administrators.
 
 ![Faculty Dashboard](https://img.shields.io/badge/Next.js-14.1.0-black?style=flat-square&logo=next.js)
